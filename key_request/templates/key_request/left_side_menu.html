@@ -1,6 +1,10 @@
 {% load custom_tags %}
 
-<section id="left-side-menu" class="left-side-menu">
+<button class="btn btn-primary left-side-menu-toggle" type="button" data-toggle="collapse" data-target="#left-side-menu" aria-expanded="false" aria-controls="left-side-menu">
+  <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+  <span class="sr-only">Toggle menu</span>
+</button>
+<section id="left-side-menu" class="left-side-menu collapse">
   <h5 class="menu-title text-center mb-4">Menu</h5>
 
   <ul class="list-no-bullets">
