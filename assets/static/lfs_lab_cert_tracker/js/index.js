@@ -1,6 +1,16 @@
 $(document).ready(function() {
   const path = window.location.href;
 
+  $(document).on('click', function(event) {
+    const menu = $('#left-side-menu');
+    const clickedInsideMenu = $(event.target).closest('#left-side-menu').length > 0;
+    const clickedToggle = $(event.target).closest('.left-side-menu-toggle').length > 0;
+
+    if (menu.hasClass('show') && !clickedInsideMenu && !clickedToggle) {
+      menu.collapse('hide');
+    }
+  });
+
   const uls = $('#left-side-menu').find('ul');
   for (const ul of uls) {
     const hyperlinks = $(ul).find('a');
