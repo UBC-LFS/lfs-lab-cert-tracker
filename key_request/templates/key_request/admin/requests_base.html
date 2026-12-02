@@ -6,7 +6,7 @@
 		<small class="text-secondary">(Total: {{ total_forms }})</small>
 	</h3>
 
-  <div class="row bg-light-gray border px-3 py-4 font-size-sm">
+  <div class="row bg-light-gray border px-3 py-4 font-size-sm mx-0">
 		<div class="col-md-9" style="border-right: 1px solid #bbb;">
 			{% include 'key_request/subpages/search_filters.html' with path=path %}
 		</div>
@@ -121,7 +121,7 @@
 							{% endif %}
 
 							{% include 'key_request/subpages/modal_archive_request_or_room.html' with form=form archive_request=True %}
-
+							<br/>
 							{% include 'key_request/subpages/modal_disable_room.html' with form=form %}
 							
   	        </td>

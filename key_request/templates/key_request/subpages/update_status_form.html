@@ -1,7 +1,7 @@
 <form class="js-loading-submit w-100" data-loading-text="Updating..." action="" method="post">
   {% csrf_token %}
 
-  <div class="d-flex align-items-center mb-1">
+  <div class="d-flex justify-content-center align-items-center mb-1">
     <select class="form-control-xs mr-2" name="status">
       <option value="">Select</option>
       {% for id, status_str in req_status_dict.items %}

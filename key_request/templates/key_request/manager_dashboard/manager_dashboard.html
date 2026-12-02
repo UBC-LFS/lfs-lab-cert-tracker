@@ -23,7 +23,7 @@
       <small class="text-secondary">(Total: {{ total_forms }})</small>
     </h3>
 
-    <div class="row bg-light-gray border px-3 py-4 font-size-sm">
+    <div class="row bg-light-gray border px-3 py-4 font-size-sm mx-0">
       <div class="col-md-9" style="border-right: 1px solid #bbb;">
         {% include 'key_request/subpages/search_filters.html' with path=path %}
       </div>
@@ -84,6 +84,7 @@
               </td>
               <td>
                 {{ form.user.get_full_name }}
+                <br />
                 {% include 'key_request/subpages/modal_user_training_records.html' with data=form %}
               </td>
               <td>
